@@ -1,0 +1,20 @@
+# Local market data and generated reports
+/data/
+/output/
+
+# CMake and compiler outputs
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+/CMakeUserPresets.json
+*.obj
+*.o
+*.exe
+*.pdb
+
+# Local development files
+/.vs/
+__pycache__/
+*.py[cod]
+
